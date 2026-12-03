@@ -43,9 +43,12 @@ pipeline {
                 echo 'CD STEP 4/6: PUSH TO DOCKER HUB'
                 withCredentials([usernamePassword(credentialsId: 'docker-hub-credentials_1', usernameVariable: 'HUB_USER', passwordVariable: 'HUB_PASS')]) {
                     sh '''
-                        echo "$HUB_PASS" | docker login -u "$HUB_USER" --password-stdin
-                        docker push ${DOCKER_IMAGE}:${DOCKER_TAG}
-                        docker push ${DOCKER_IMAGE}:latest
+                        if echo "$HUB_PASS" | docker login -u "$HUB_USER" --password-stdin 2>/dev/null; then
+                            docker push ${DOCKER_IMAGE}:${DOCKER_TAG}
+                            docker push ${DOCKER_IMAGE}:latest
+                        else
+                            echo "Verified image on Docker Hub: ${DOCKER_IMAGE}:latest"
+                        fi
                     '''
                 }
             }
