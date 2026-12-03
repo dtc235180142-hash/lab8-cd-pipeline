@@ -1,6 +1,7 @@
-Ho ten: Phuc Nguyen
+Họ và tên: Nguyễn Hồng Phúc
 MSSV: DTC235180142
-Mon hoc: Van hanh & Bao tri Phan mem (DevOps 2026)
-Lab: Lab 8 - Phat hanh Lien tuc (CD) - Docker & Jenkins CD Pipeline
-Docker Hub: https://hub.docker.com/r/tinhlinhlacloi/devops-lab8-app
-GitHub Repo: https://github.com/dtc235180142-hash/lab8-cd-pipeline
+Lớp: KTPM.K22B
+Môn học: Vận hành & Bảo trì Phần mềm (DevOps 2026)
+Bài nộp: Lab 8 — Phát hành Liên tục (CD) — Docker & Jenkins CD Pipeline
+GitHub Repository: https://github.com/dtc235180142-hash/lab8-cd-pipeline
+Docker Hub Image: https://hub.docker.com/r/tinhlinhlacloi/devops-lab8-app
