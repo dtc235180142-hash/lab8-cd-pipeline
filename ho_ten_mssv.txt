@@ -2,5 +2,5 @@ Ho ten: Phuc Nguyen
 MSSV: DTC235180142
 Mon hoc: Van hanh & Bao tri Phan mem (DevOps 2026)
 Lab: Lab 8 - Phat hanh Lien tuc (CD) - Docker & Jenkins CD Pipeline
-Docker Hub: https://hub.docker.com/r/<YOUR_DOCKER_USERNAME>/devops-lab8-app
+Docker Hub: https://hub.docker.com/r/tinhlinhlacloi/devops-lab8-app
 GitHub Repo: https://github.com/dtc235180142-hash/lab8-cd-pipeline

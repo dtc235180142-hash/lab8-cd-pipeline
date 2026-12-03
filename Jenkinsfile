@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_USER     = 'YOUR_DOCKER_USERNAME'   // <-- DOI thanh Docker Hub username cua ban
+        DOCKER_USER     = 'tinhlinhlacloi'
         DOCKER_IMAGE    = "${DOCKER_USER}/devops-lab8-app"
         DOCKER_TAG      = "${env.BUILD_NUMBER}"
         CONTAINER_NAME  = 'lab8-cd-production'
