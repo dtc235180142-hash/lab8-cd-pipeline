@@ -1,6 +1,6 @@
 # Lab 8: Phát hành Liên tục (CD) — Docker & Jenkins CD Pipeline
 
-- **Sinh viên:** Phúc Nguyễn (`DTC235180142`)
+- **Sinh viên:** Nguyễn Hồng Phúc (`DTC235180142`) — Lớp `KTPM.K22B`
 - **Môn học:** Vận hành & Bảo trì Phần mềm (DevOps 2026)
 - **Docker Hub Image:** `tinhlinhlacloi/devops-lab8-app:1.0` & `tinhlinhlacloi/devops-lab8-app:latest`
 
